@@ -18,6 +18,12 @@ Only a limited set of styles are supported, don't go overboard:
 
 ## GitLab Pipelines
 
-Make sure that you use an image, which support the ANSI sequences. For example, Alpine doesn't, but Debian does:
+Make sure that you use an image, which support the ANSI sequences. For example, Alpine doesn't, Debian does colours:
 
 ![gitlab](gitlab.png)
+
+## CircleCI Workflows
+
+All styles are supported:
+
+![circleci](circleci.png)
