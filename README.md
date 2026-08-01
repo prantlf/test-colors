@@ -11,3 +11,7 @@ Expected output:
 GitHub Actions:
 
 ![github](github.png)
+
+GitLab Pipeline:
+
+![gitlab](gitlab.png)
