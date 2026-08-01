@@ -1,0 +1,7 @@
+variables:
+  FF_TIMESTAMPS: 1
+
+test:
+  image: alpine:latest
+  script:
+    - ./print.sh
