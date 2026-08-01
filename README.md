@@ -6,24 +6,30 @@ Check if various CI pipelines support ANSI colour sequences in the live build lo
 
 Most local terminal applications support all ANSI sequences. For example, Ghostty does, Alacritty iTerm2 do except for overline, Terminal only the basic colours.
 
-![dark](dark.png)
+![Dark console example](dark.png)
 
-![light](light.png)
+![Light console example](light.png)
 
 ## GitHub Actions
 
 Only a limited set of styles are supported, don't go overboard:
 
-![github](github.png)
+![GitHub outout example](github.png)
 
 ## GitLab Pipelines
 
 Make sure that you use an image, which support the ANSI sequences. For example, Alpine doesn't, Debian does colours:
 
-![gitlab](gitlab.png)
+![GitLab output example](gitlab.png)
 
 ## CircleCI Workflows
 
 All styles are supported:
 
-![circleci](circleci.png)
+![CircleCI output example](circleci.png)
+
+## Browsers Using Blink Core
+
+Chrome, Chromium and other browser which use the Blink core, support ANSI sequences for colours and some other styles when logging on the console:
+
+![Chrome console example](chrome.png)
