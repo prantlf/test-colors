@@ -1,11 +1,41 @@
 #!/bin/sh
 
+BLACK='\033[0;30m'
 RED='\033[0;31m'
 GREEN='\033[0;32m'
-YELLOW='\033[1;33m'
+YELLOW='\033[0;33m'
 BLUE='\033[0;34m'
+MAGENTA='\033[0;35m'
+CYAN='\033[0;36m'
+WHITE='\033[0;37m'
+GRAY='\033[0;90m'
+
+BLACKBRIGHT="\033[0;90m"
+REDBRIGHT="\033[0;91m"
+GREENBRIGHT="\033[0;92m"
+YELLOWBRIGHT="\033[0;93m"
+BLUEBRIGHT="\033[0;94m"
+MAGENTABRIGHT="\033[0;95m"
+CYANBRIGHT="\033[0;96m"
+WHITEBRIGHT="\033[0;97m"
+
+BOLD='\033[0;1m'
+DIM='\033[0;2m'
+ITALIC='\033[0;3m'
+UNDERLINE='\033[0;4m'
+UNDERLINEDOUBLE='\033[0;4:2m'
+UNDERLINECURLY='\033[0;4:3m'
+UNDERLINEDOTTED='\033[0;4:4m'
+UNDERLINEDASHED='\033[0;4:5m'
+OVERLINE='\033[0;53m'
+INVERSE='\033[0;7m'
+HIDDEN='\033[0;8m'
+STRIKETHROUGH='\033[0;9m'
+
 RESET='\033[0m'
 
-echo "1 ${GREEN}Build passed${RESET}"
-echo "2 ${RED}Error: file not found${RESET}"
-echo "3 ${YELLOW}Warning: low memory${RESET}"
+echo "${BLACK}black${RESET} ${RED}red${RESET} ${GREEN}green${RESET} ${YELLOW}yellow${RESET} ${BLUE}blue${RESET} ${MAGENTA}magenta${RESET} ${CYAN}cyan${RESET} ${WHITE}white${RESET} ${GRAY}gray${RESET}"
+echo "${BLACKBRIGHT}blackbright${RESET} ${REDBRIGHT}redbright${RESET} ${GREENBRIGHT}greenbright${RESET} ${YELLOWBRIGHT}yellowbright${RESET} ${BLUEBRIGHT}bluebright${RESET} ${MAGENTABRIGHT}magentabright${RESET} ${CYANBRIGHT}cyanbright${RESET} ${WHITEBRIGHT}whitebright${RESET}"
+echo "${BOLD}bold${RESET} ${DIM}dim${RESET} ${ITALIC}italic${RESET} ${INVERSE}inverse${RESET} ${HIDDEN}hidden${RESET}"
+echo "${UNDERLINE}underline${RESET} ${UNDERLINEDOUBLE}underlinedouble${RESET} ${UNDERLINECURLY}underlinecurly${RESET} ${UNDERLINEDOTTED}underlinedotted${RESET} ${UNDERLINEDASHED}underlinedashed${RESET} ${OVERLINE}overline${RESET} ${STRIKETHROUGH}strikethrough${RESET}"
+
