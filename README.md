@@ -2,16 +2,22 @@
 
 Check if various CI pipelines support ANSI colour sequences in the live build log.
 
-Expected output:
+## Local
+
+Most local terminal applications support all ANSI sequences. For example, Ghostty does, Alacritty iTerm2 do except for overline, Terminal only the basic colours.
 
 ![dark](dark.png)
 
 ![light](light.png)
 
-GitHub Actions:
+## GitHub Actions
+
+Only a limited set of styles are supported, don't go overboard:
 
 ![github](github.png)
 
-GitLab Pipeline:
+## GitLab Pipelines
+
+Make sure that you use an image, which support the ANSI sequences. For example, Alpine doesn't, but Debian does:
 
 ![gitlab](gitlab.png)
