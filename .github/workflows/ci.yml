@@ -10,4 +10,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v7
-    - run: ./print.sh
+    - run: |
+        echo "direct output"
+        ./print.sh
+        echo "piped output"
+        ./print.sh | cat
+        echo "output to a file"
+        ./print.sh > out
+        cat out

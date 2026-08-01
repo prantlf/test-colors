@@ -1,4 +1,10 @@
 image: Ubuntu
 
-build_script:
-  - ./print.sh
+build_script: |
+  echo "direct output"
+  ./print.sh
+  echo "piped output"
+  ./print.sh | cat
+  echo "output to a file"
+  ./print.sh > out
+  cat out
