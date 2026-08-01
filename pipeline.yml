@@ -1,0 +1,9 @@
+steps:
+  - command: |
+      echo "direct output"
+      ./print.sh
+      echo "piped output"
+      ./print.sh | cat
+      echo "output to a file"
+      ./print.sh > out
+      cat out
